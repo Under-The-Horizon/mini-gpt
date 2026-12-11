@@ -15,3 +15,10 @@ From the project root, run:
     mkdir -p data
     curl -L https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt -o data/tinyshakespeare.txt
     python -m pytest tests/ -v
+
+## Day 1 — Character tokenizer
+
+- Dataset: Tiny Shakespeare, 1,115,394 characters.
+- Vocabulary: 65 unique characters.
+- Token IDs: integers from 0 to 64, stored as `torch.int64`.
+- Uniform prediction baseline for Day 2: `ln(65) = 4.174387` nats per token.
