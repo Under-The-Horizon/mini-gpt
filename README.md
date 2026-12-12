@@ -22,3 +22,36 @@ From the project root, run:
 - Vocabulary: 65 unique characters.
 - Token IDs: integers from 0 to 64, stored as `torch.int64`.
 - Uniform prediction baseline for Day 2: `ln(65) = 4.174387` nats per token.
+
+## Day 2 — Bigram Language Model
+
+Implemented a character-level bigram language model using PyTorch.
+
+### Features
+
+- Contiguous 90/10 training and validation split
+- Random mini-batch sampling
+- Next-token prediction using trainable embeddings
+- Cross-entropy loss
+- AdamW optimization
+- Autoregressive text generation
+- Count-based and neural bigram comparison
+- Training and validation loss visualization
+
+### Configuration
+
+| Hyperparameter | Value |
+|---|---|
+| Vocabulary size | 65 |
+| Batch size | 32 |
+| Block size | 8 |
+| Learning rate | 0.01 |
+| Training steps | 5000 |
+| Trainable parameters | 4225 |
+
+### Results
+
+- [Training report](results/day2.md)
+- [Baseline comparison](results/day2_baselines.csv)
+
+![Training and validation loss](results/day2_loss.png)
