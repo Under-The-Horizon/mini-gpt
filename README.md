@@ -55,3 +55,31 @@ Implemented a character-level bigram language model using PyTorch.
 - [Baseline comparison](results/day2_baselines.csv)
 
 ![Training and validation loss](results/day2_loss.png)
+
+## Day 3 — Causal Self-Attention
+
+Implemented a single scaled dot-product causal
+self-attention head from scratch using PyTorch.
+
+### Features
+
+- Query, key and value projections
+- Scaled dot-product attention
+- Lower-triangular causal masking
+- Attention dropout
+- Attention weight extraction
+- Behavioral causality testing
+- Attention visualization
+
+### Experiments
+
+- Matrix multiplication for weighted averages
+- Attention score variance scaling
+- Permutation equivariance
+- Attention visualization on Tiny Shakespeare
+
+### Results
+
+- [Day 3 experimental report](results/day3.md)
+
+![Untrained Attention](results/day3_attention_untrained.png)
